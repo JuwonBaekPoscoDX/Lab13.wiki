@@ -2,8 +2,8 @@
 
 역할에 대해서는
 
-김연희 학우님 : miniproject.h파일 생성
-저(백주원) : miniproject.h에 대한 .c파일 생성
+김연희 학우님 : miniproject.h파일 생성, main.c파일 생성.
+저(백주원) :  miniproject.c 파일 주 개발...
 일단 이렇게 먼저 정해졌습니다.
 
 1. 아이템 추가
