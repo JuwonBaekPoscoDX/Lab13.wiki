@@ -59,6 +59,11 @@
 
 
 
-5월2일 오전 3시 35분에 readMenu, addData, listRes, update함수 구현을 완료했습니다.
---5월2일 오후 1시에 delete함수 개발 시작 예정입니다.--
-5월 2일 오후 1시 15분에 delete 함수 구현 완료되었습니다! 
+5월2일 오전 3시 35분에 readMenu, addData, listRes, update함수 구현을 완료했습니다!
+
+
+
+-5월2일 오후 1시에 delete함수 개발 시작 예정입니다.-
+
+
+5월 2일 오후 1시 15분에 delete 함수 구현 완료되었습니다!
