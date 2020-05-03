@@ -68,6 +68,8 @@
 
 5월 2일 오후 1시 15분에 delete 함수 구현 완료되었습니다!
 
+5월 2일 김연희학우님 sortName함수 구현 완료되었습니다!
+
 
 마크다운 문법
 https://gist.github.com/ihoneymon/652be052a0727ad59601
