@@ -79,8 +79,6 @@
 
 https://gist.github.com/ihoneymon/652be052a0727ad59601
 
-
 fscanf와 eof 사용시 주의사항
-
 
 https://me.tistory.com/380  
