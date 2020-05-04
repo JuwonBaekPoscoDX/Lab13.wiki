@@ -74,6 +74,8 @@
 
 5월 4일 Save, Load함수 구현을 완료했습니다!!
 
+5월 5일 recommand 함수 업데이트 예정
+
 
 마크다운 문법
 https://gist.github.com/ihoneymon/652be052a0727ad59601
