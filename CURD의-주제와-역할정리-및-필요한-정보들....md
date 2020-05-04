@@ -70,6 +70,17 @@
 
 5월 2일 김연희학우님 sortName함수 구현 완료되었습니다!
 
+5월 4일 김연희 학우님 sortPrice함수, recommand함수 구현 완료되었습니다!
+
+5월 4일 Save, Load함수 구현을 완료했습니다!!
+
 
 마크다운 문법
+
 https://gist.github.com/ihoneymon/652be052a0727ad59601
+
+
+fscanf와 eof 사용시 주의사항
+
+
+https://me.tistory.com/380  
