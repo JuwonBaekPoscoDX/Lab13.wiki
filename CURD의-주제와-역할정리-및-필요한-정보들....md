@@ -96,3 +96,6 @@ https://gist.github.com/ihoneymon/652be052a0727ad59601
 
 fscanf와 eof 사용시 주의사항
 https://me.tistory.com/380  
+
+협업하는법 참고링크 
+ https://milooy.wordpress.com/2017/06/21/working-together-with-github-tutorial/
