@@ -67,10 +67,7 @@
 
 5월2일 오전 3시 35분에 readMenu, addData, listRes, update함수 구현을 완료했습니다!
 
-
-
 ~~5월2일 오후 1시에 delete함수 개발 시작 예정입니다.~~
-
 
 5월 2일 오후 1시 15분에 delete 함수 구현 완료되었습니다!
 
@@ -88,7 +85,23 @@
 
 5월 9일 SearchName함수 업데이트 완료!(백주원)
 
-5월 9일 김연희 학우님 SearchData함수, SearchReputation, SearchPrice함수 업데이트 시작
+~~5월 9일 김연희 학우님 SearchData함수, SearchReputation, SearchPrice함수 업데이트 시작~~
+
+5월 11일 김연희 학우님 SearchData, SearchReputation, SearchPrice함수 업데이트 완료!!
+
+5월 11일 SearchData, SearchReputation, SearchPrice함수 업데이트
+(업데이트 사항
+
+ Search Reputation과 Price에서 정확한 값을 넣어야 출력 가능하게 하는 것에서
+
+~점 이상의 식당, ~원 이하의 식당 이렇게 출력하는 것으로 출력하도록 수정
+
+SearchData에서는 데이터의 수가 0일경우 그냥 return하도록 수정
+
+그리고 '이름', '가격', '평점'이 Data출력과 맞게끔 조정
+)
+
+
 
 
 마크다운 문법
