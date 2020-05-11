@@ -90,6 +90,7 @@
 5월 11일 김연희 학우님 SearchData, SearchReputation, SearchPrice함수 업데이트 완료!!
 
 5월 11일 SearchData, SearchReputation, SearchPrice함수 업데이트
+
 (업데이트 사항
 
  Search Reputation과 Price에서 정확한 값을 넣어야 출력 가능하게 하는 것에서
